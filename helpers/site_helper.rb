@@ -86,8 +86,9 @@ module SiteHelper
     path.end_with?("/") ? path : "#{path}/"
   end
 
+  # The site moved to bradgessler.com; canonical (and the feed) point there.
   def canonical_url(page = current_page)
-    URI.join(SITE_URL, path_for(page)).to_s
+    redirect_url(page)
   end
 
   # Open Graph Plus currently fails to render any path below the root; nested

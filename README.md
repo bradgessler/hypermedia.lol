@@ -1,3 +1,5 @@
+> **hypermedia.lol moved to [bradgessler.com/articles](https://bradgessler.com/articles/).** Every page here redirects to its new home. The articles' sources stay below for history.
+
 # hypermedia.lol
 
 Short, over-the-top, well-sourced arguments for using what the browser already
